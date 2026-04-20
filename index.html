@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Mohammad Habahbeh - Full-Stack Developer & Oracle Programmer. Web development, mobile apps, AI & Machine Learning projects." />
+<meta name="author" content="Mohammad Habahbeh" />
+<meta name="keywords" content="Mohammad Habahbeh, Full-Stack Developer, Oracle Programmer, Python, Django, React Native, Web Development, Mobile Development, AI, Machine Learning" />
+<meta property="og:title" content="Mohammad Habahbeh - Full-Stack Developer" />
+<meta property="og:description" content="Full-Stack Developer & Oracle Programmer | Web, Mobile & AI Solutions" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://habahbeh.github.io/" />
+<title>Mohammad Habahbeh - Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="styles.css?v=5" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%234000A5'/%3E%3Ctext x='50' y='66' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold' font-size='52'%3EM%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-mark">
+        <img src="personal image.jpeg" alt="Mohammad Habahbeh" />
+        <span class="logo-status" aria-hidden="true"></span>
+      </span>
+      <span class="logo-text">
+        <span class="logo-name" data-en="Mohammad Habahbeh" data-ar="محمد الحبابحة">Mohammad Habahbeh</span>
+        <span class="logo-role" data-en="Developer · AI · Full-Stack" data-ar="مطوّر · ذكاء اصطناعي · فل ستاك">Developer · AI · Full-Stack</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" data-en="About" data-ar="نبذة">About</a>
+      <a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#cv" data-en="CV" data-ar="السيرة الذاتية">CV</a>
+      <a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a>
+    </nav>
+
+    <div class="nav-controls">
+      <button class="ctrl-btn" id="langToggle" aria-label="Toggle language" title="العربية / English">
+        <i class="fa-solid fa-language"></i>
+        <span id="langLabel">AR</span>
+      </button>
+      <button class="ctrl-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="ctrl-btn menu-btn" id="menuBtn" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-pattern"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <div class="hero-tag" data-en="Available for freelance & collaboration" data-ar="متاح للعمل الحر والتعاون">
+        <span class="dot"></span>
+        <span>Available for freelance & collaboration</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span data-en="Hi, I'm" data-ar="مرحبًا، أنا">Hi, I'm</span>
+        <span class="gradient-text" data-en="Mohammad Habahbeh" data-ar="محمد الحبابحة">Mohammad Habahbeh</span>
+      </h1>
+
+      <h2 class="hero-subtitle typewriter">
+        <span id="typeTarget"></span><span class="cursor">|</span>
+      </h2>
+
+      <p class="hero-bio" data-en="Full-Stack Developer & Oracle Programmer with 16+ years of experience at the General Budget Department of Jordan. Master's in Computer Science from Zarqa University. Building robust web applications, mobile apps, and AI-powered solutions using Python, Django, React Native, and Oracle technologies." data-ar="مطوّر فل ستاك ومبرمج أوراكل بخبرة تزيد عن ١٦ عامًا في دائرة الموازنة العامة في الأردن. ماجستير في علوم الحاسوب من جامعة الزرقاء. أبني تطبيقات ويب متينة وتطبيقات جوال وحلول ذكاء اصطناعي باستخدام Python وDjango وReact Native وتقنيات Oracle.">
+        Full-Stack Developer & Oracle Programmer with 16+ years of experience at the General Budget Department of Jordan. Master's in Computer Science from Zarqa University. Building robust web applications, mobile apps, and AI-powered solutions using Python, Django, React Native, and Oracle technologies.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span data-en="Get in touch" data-ar="تواصل معي">Get in touch</span>
+        </a>
+        <span class="cta-separator">|</span>
+        <a href="Mohammad_Habahbeh_CV.docx" class="btn btn-outline" target="_blank" rel="noopener">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span>
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/habahbeh" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/mohammad-habahbeh/" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:habahbeh1000@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+962776900900" title="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-wrap">
+        <div class="avatar-ring"></div>
+        <div class="avatar">
+          <img class="avatar-img" src="personal image.jpeg" alt="Mohammad Habahbeh" />
+        </div>
+        <div class="float-chip chip-1"><i class="fa-solid fa-code"></i><span data-en="Full-Stack" data-ar="فل ستاك">Full-Stack</span></div>
+        <div class="float-chip chip-2"><i class="fa-solid fa-brain"></i><span data-en="AI / ML" data-ar="ذكاء اصطناعي">AI / ML</span></div>
+        <div class="float-chip chip-3"><i class="fa-solid fa-database"></i><span data-en="Oracle" data-ar="أوراكل">Oracle</span></div>
+        <div class="float-chip chip-4"><i class="fa-solid fa-mobile-screen-button"></i><span data-en="Mobile" data-ar="موبايل">Mobile</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats strip -->
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="stat-num" data-count="16" data-suffix="+">16+</div><div class="stat-label" data-en="Years of Experience" data-ar="سنوات الخبرة">Years of Experience</div></div>
+      <div class="stat"><div class="stat-num" data-count="15" data-suffix="+">15+</div><div class="stat-label" data-en="Projects Delivered" data-ar="مشاريع مُنجزة">Projects Delivered</div></div>
+      <div class="stat"><div class="stat-num" data-count="8" data-suffix="+">8+</div><div class="stat-label" data-en="Technologies" data-ar="تقنيات">Technologies</div></div>
+      <div class="stat"><div class="stat-num" data-count="20" data-suffix="+">20+</div><div class="stat-label" data-en="Training Courses" data-ar="دورات تدريبية">Training Courses</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-kicker" data-en="01 · About" data-ar="٠١ · نبذة">01 · About</span>
+      <h2 class="section-title" data-en="Versatile developer, proven results" data-ar="مطوّر متعدد المهارات، نتائج مثبتة">Versatile developer, proven results</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p data-en="I am a Full-Stack Developer and Oracle Programmer with over 16 years of experience at the General Budget Department (GBD) of Jordan. I specialize in building enterprise-grade web applications, government systems, and modern full-stack solutions using a diverse technology stack including Python, Django, Oracle, React Native, and Node.js." data-ar="أنا مطوّر فل ستاك ومبرمج أوراكل بخبرة تزيد عن ١٦ عامًا في دائرة الموازنة العامة في الأردن. أتخصص في بناء تطبيقات ويب على مستوى المؤسسات وأنظمة حكومية وحلول فل ستاك حديثة باستخدام تقنيات متنوعة تشمل Python وDjango وOracle وReact Native وNode.js.">I am a Full-Stack Developer and Oracle Programmer with over 16 years of experience at the General Budget Department (GBD) of Jordan. I specialize in building enterprise-grade web applications, government systems, and modern full-stack solutions using a diverse technology stack including Python, Django, Oracle, React Native, and Node.js.</p>
+        <p data-en="With a Master's degree in Computer Science from Zarqa University and expertise spanning AI/ML, web development, mobile development, and database management, I bring both academic depth and hands-on engineering to every project. I have delivered systems for government, universities, healthcare, and private sector clients." data-ar="بحصولي على درجة الماجستير في علوم الحاسوب من جامعة الزرقاء وخبرة تمتد عبر الذكاء الاصطناعي والتعلم الآلي وتطوير الويب والموبايل وإدارة قواعد البيانات، أجمع بين العمق الأكاديمي والهندسة التطبيقية في كل مشروع.">With a Master's degree in Computer Science from Zarqa University and expertise spanning AI/ML, web development, mobile development, and database management, I bring both academic depth and hands-on engineering to every project. I have delivered systems for government, universities, healthcare, and private sector clients.</p>
+
+        <div class="about-grid-inner">
+          <div class="about-card">
+            <i class="fa-solid fa-code"></i>
+            <h4 data-en="Web Development" data-ar="تطوير الويب">Web Development</h4>
+            <p data-en="Django, ASP.NET, Node.js, AngularJS, full-stack apps." data-ar="Django وASP.NET وNode.js وAngularJS وتطبيقات فل ستاك.">Django, ASP.NET, Node.js, AngularJS, full-stack apps.</p>
+          </div>
+          <div class="about-card">
+            <i class="fa-solid fa-database"></i>
+            <h4 data-en="Database & Oracle" data-ar="قواعد البيانات وأوراكل">Database & Oracle</h4>
+            <p data-en="Oracle Forms, Reports, MySQL, MongoDB, Firebase." data-ar="Oracle Forms وReports وMySQL وMongoDB وFirebase.">Oracle Forms, Reports, MySQL, MongoDB, Firebase.</p>
+          </div>
+          <div class="about-card">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h4 data-en="Mobile Development" data-ar="تطوير الموبايل">Mobile Development</h4>
+            <p data-en="React Native, Android (Java/Kotlin), cross-platform." data-ar="React Native وأندرويد (Java/Kotlin) ومنصات متعددة.">React Native, Android (Java/Kotlin), cross-platform.</p>
+          </div>
+          <div class="about-card">
+            <i class="fa-solid fa-brain"></i>
+            <h4 data-en="AI & Machine Learning" data-ar="الذكاء الاصطناعي">AI & Machine Learning</h4>
+            <p data-en="RAG, GAN, model development and deployment." data-ar="RAG وGAN وتطوير النماذج ونشرها.">RAG, GAN, model development and deployment.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="about-side">
+        <div class="info-card">
+          <h4 data-en="Quick Facts" data-ar="معلومات سريعة">Quick Facts</h4>
+          <ul class="info-list">
+            <li><i class="fa-solid fa-location-dot"></i><span data-en="Amman, Jordan" data-ar="عمّان، الأردن">Amman, Jordan</span></li>
+            <li><i class="fa-solid fa-briefcase"></i><span data-en="Oracle Programmer · Full-Stack Dev" data-ar="مبرمج أوراكل · مطوّر فل ستاك">Oracle Programmer · Full-Stack Dev</span></li>
+            <li><i class="fa-solid fa-graduation-cap"></i><span data-en="M.Sc., Zarqa University" data-ar="ماجستير - جامعة الزرقاء">M.Sc., Zarqa University</span></li>
+            <li><i class="fa-solid fa-language"></i><span data-en="Arabic (native), English (proficient)" data-ar="العربية (الأم)، الإنجليزية (متمكّن)">Arabic (native), English (proficient)</span></li>
+          </ul>
+          <div class="info-links">
+            <a href="https://github.com/habahbeh" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/mohammad-habahbeh/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="mailto:habahbeh1000@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE / EDUCATION -->
+<section class="section alt" id="experience">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-kicker" data-en="02 · Journey" data-ar="٠٢ · المسيرة">02 · Journey</span>
+      <h2 class="section-title" data-en="Experience & Education" data-ar="الخبرات والتعليم">Experience & Education</h2>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="exp" data-en="Experience" data-ar="الخبرات">Experience</button>
+      <button class="tab-btn" data-tab="edu" data-en="Education" data-ar="التعليم">Education</button>
+      <button class="tab-btn" data-tab="training" data-en="Training" data-ar="التدريب">Training</button>
+    </div>
+
+    <!-- Experience timeline -->
+    <div class="tab-panel active" id="tab-exp">
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">2008 - <span data-en="Present" data-ar="حتى الآن">Present</span></span>
+            <h3 data-en="Oracle Programmer" data-ar="مبرمج أوراكل">Oracle Programmer</h3>
+            <span class="tl-org" data-en="General Budget Department (GBD) · Amman" data-ar="دائرة الموازنة العامة · عمّان">General Budget Department (GBD) · Amman</span>
+            <ul>
+              <li data-en="Developing and maintaining enterprise Oracle systems including HR, Budget, Manpower, and IT Supplies systems." data-ar="تطوير وصيانة أنظمة Oracle المؤسسية تشمل الموارد البشرية والموازنة والقوى العاملة واللوازم.">Developing and maintaining enterprise Oracle systems including HR, Budget, Manpower, and IT Supplies systems.</li>
+              <li data-en="Building Oracle Forms and Reports for critical government financial operations." data-ar="بناء Oracle Forms وReports للعمليات المالية الحكومية الحرجة.">Building Oracle Forms and Reports for critical government financial operations.</li>
+              <li data-en="Full-stack web development using Django, Node.js, and modern frontend technologies." data-ar="تطوير ويب فل ستاك باستخدام Django وNode.js وتقنيات الواجهة الأمامية الحديثة.">Full-stack web development using Django, Node.js, and modern frontend technologies.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">2020 - 2021</span>
+            <h3 data-en="Freelance Web Developer" data-ar="مطوّر ويب مستقل">Freelance Web Developer</h3>
+            <span class="tl-org" data-en="Various Clients · Jordan" data-ar="عملاء متعددون · الأردن">Various Clients · Jordan</span>
+            <ul>
+              <li data-en="Built Sense Anywhere - a web application for managing and controlling sensors using Django with API integration." data-ar="بنيت Sense Anywhere - تطبيق ويب لإدارة ومراقبة الحسّاسات باستخدام Django مع تكامل API.">Built Sense Anywhere - a web application for managing and controlling sensors using Django with API integration.</li>
+              <li data-en="Developed Jordan Leaders in Innovation Fellowships (JLIF) web application using Django." data-ar="طوّرت تطبيق ويب Jordan Leaders in Innovation Fellowships (JLIF) باستخدام Django.">Developed Jordan Leaders in Innovation Fellowships (JLIF) web application using Django.</li>
+              <li data-en="Created web applications for University of Petra including Payroll System and Scientific Research platform." data-ar="أنشأت تطبيقات ويب لجامعة البترا تشمل نظام الرواتب ومنصة البحث العلمي.">Created web applications for University of Petra including Payroll System and Scientific Research platform.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date">2018 - 2020</span>
+            <h3 data-en="Web Developer (Part-time)" data-ar="مطوّر ويب (دوام جزئي)">Web Developer (Part-time)</h3>
+            <span class="tl-org" data-en="Foodjay · Munawaat · Autopia" data-ar="Foodjay · منوعات · Autopia">Foodjay · Munawaat · Autopia</span>
+            <ul>
+              <li data-en="Developed Foodjay and Munawaat websites using Django with responsive design." data-ar="طوّرت مواقع Foodjay وMunawaat باستخدام Django مع تصميم متجاوب.">Developed Foodjay and Munawaat websites using Django with responsive design.</li>
+              <li data-en="Developed and supported Autopia website using ASP.NET." data-ar="طوّرت ودعمت موقع Autopia باستخدام ASP.NET.">Developed and supported Autopia website using ASP.NET.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-date"><span data-en="Jan" data-ar="يناير">Jan</span> - <span data-en="Jun" data-ar="يونيو">Jun</span> 2014</span>
+            <h3 data-en="IT Specialist (Part-time)" data-ar="أخصائي تكنولوجيا معلومات (دوام جزئي)">IT Specialist (Part-time)</h3>
+            <span class="tl-org">Al-Baheth Company · Amman</span>
+            <ul>
+              <li data-en="Provided IT support and development services for various client projects." data-ar="قدّمت خدمات دعم وتطوير تقنية المعلومات لمشاريع عملاء متنوعة.">Provided IT support and development services for various client projects.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="tab-panel" id="tab-edu">
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-year">2023 - 2024</div>
+          <h3 data-en="Zarqa University" data-ar="جامعة الزرقاء">Zarqa University</h3>
+          <p class="edu-degree" data-en="Master's in Computer Science" data-ar="ماجستير في علوم الحاسوب">Master's in Computer Science</p>
+          <p class="edu-dept" data-en="Department of Computer Science" data-ar="قسم علوم الحاسوب">Department of Computer Science</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2004 - 2007</div>
+          <h3 data-en="Al al-Bayt University" data-ar="جامعة آل البيت">Al al-Bayt University</h3>
+          <p class="edu-degree" data-en="B.Sc. in Computer Science" data-ar="بكالوريوس في علوم الحاسوب">B.Sc. in Computer Science</p>
+          <p class="edu-dept" data-en="Department of Computer Science" data-ar="قسم علوم الحاسوب">Department of Computer Science</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Training -->
+    <div class="tab-panel" id="tab-training">
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-solid fa-database"></i></div>
+          <h3>Oracle r12 & r11i</h3>
+          <p class="edu-dept" data-en="Oracle Database Administration & Development" data-ar="إدارة وتطوير قواعد بيانات Oracle">Oracle Database Administration & Development</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-brands fa-microsoft"></i></div>
+          <h3>Microsoft .NET Framework 2.0</h3>
+          <p class="edu-dept" data-en="Web Application Development Track" data-ar="مسار تطوير تطبيقات الويب">Web Application Development Track</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-solid fa-gem"></i></div>
+          <h3>Crystal Report 10</h3>
+          <p class="edu-dept" data-en="Report Design & Development" data-ar="تصميم وتطوير التقارير">Report Design & Development</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-solid fa-chart-gantt"></i></div>
+          <h3 data-en="Project Management" data-ar="إدارة المشاريع">Project Management</h3>
+          <p class="edu-dept" data-en="Professional Project Management Course" data-ar="دورة إدارة مشاريع احترافية">Professional Project Management Course</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-solid fa-server"></i></div>
+          <h3 data-en="IT Infrastructure Analysis" data-ar="تحليل البنية التحتية">IT Infrastructure Analysis</h3>
+          <p class="edu-dept" data-en="IT Infrastructure Analysis & Engineering" data-ar="تحليل وهندسة البنية التحتية لتقنية المعلومات">IT Infrastructure Analysis & Engineering</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-solid fa-globe"></i></div>
+          <h3 data-en="Interactive Web Design" data-ar="تصميم الويب التفاعلي">Interactive Web Design</h3>
+          <p class="edu-dept" data-en="Websites Design, Development & Administration" data-ar="تصميم وتطوير وإدارة مواقع الويب">Websites Design, Development & Administration</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-solid fa-chart-bar"></i></div>
+          <h3 data-en="Performance Measurement" data-ar="قياس الأداء">Performance Measurement</h3>
+          <p class="edu-dept" data-en="Performance Indicators Using Computer" data-ar="مؤشرات الأداء باستخدام الحاسوب">Performance Indicators Using Computer</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year"><i class="fa-solid fa-code"></i></div>
+          <h3>C#.NET & PHP</h3>
+          <p class="edu-dept">Jitawi Center</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-kicker" data-en="03 · Stack" data-ar="٠٣ · المهارات">03 · Stack</span>
+      <h2 class="section-title" data-en="Skills & Technologies" data-ar="المهارات والتقنيات">Skills & Technologies</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4><i class="fa-solid fa-code"></i> <span data-en="Programming Languages" data-ar="لغات البرمجة">Programming Languages</span></h4>
+        <div class="skill-chips">
+          <span class="skill-chip"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="skill-chip"><i class="fa-brands fa-java"></i> Java</span>
+          <span class="skill-chip">Kotlin</span>
+          <span class="skill-chip"><i class="fa-brands fa-js"></i> JavaScript (JSX)</span>
+          <span class="skill-chip"><i class="fa-brands fa-php"></i> PHP</span>
+          <span class="skill-chip">C#.NET</span>
+          <span class="skill-chip">SQL / PL-SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4><i class="fa-solid fa-cubes"></i> <span data-en="Frameworks & Technologies" data-ar="الأطر والتقنيات">Frameworks & Technologies</span></h4>
+        <div class="skill-chips">
+          <span class="skill-chip"><i class="fa-brands fa-python"></i> Django</span>
+          <span class="skill-chip"><i class="fa-brands fa-react"></i> React Native</span>
+          <span class="skill-chip"><i class="fa-brands fa-node-js"></i> Node.js</span>
+          <span class="skill-chip"><i class="fa-brands fa-angular"></i> AngularJS</span>
+          <span class="skill-chip">CakePHP</span>
+          <span class="skill-chip">ASP.NET</span>
+          <span class="skill-chip"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+          <span class="skill-chip"><i class="fa-brands fa-html5"></i> HTML5</span>
+          <span class="skill-chip"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+          <span class="skill-chip">jQuery</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4><i class="fa-solid fa-database"></i> <span data-en="Databases" data-ar="قواعد البيانات">Databases</span></h4>
+        <div class="skill-chips">
+          <span class="skill-chip">Oracle (Forms & Reports)</span>
+          <span class="skill-chip">MySQL</span>
+          <span class="skill-chip">MongoDB</span>
+          <span class="skill-chip">Firebase</span>
+          <span class="skill-chip">JSON / XML</span>
+          <span class="skill-chip">DataTables</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4><i class="fa-solid fa-brain"></i> <span data-en="AI & Domain Knowledge" data-ar="الذكاء الاصطناعي والتخصصات">AI & Domain Knowledge</span></h4>
+        <div class="skill-chips">
+          <span class="skill-chip" data-en="RAG (Retrieval-Augmented Generation)" data-ar="RAG (التوليد المعزّز بالاسترجاع)">RAG (Retrieval-Augmented Generation)</span>
+          <span class="skill-chip" data-en="GAN (Generative Adversarial Networks)" data-ar="GAN (الشبكات التوليدية التنافسية)">GAN (Generative Adversarial Networks)</span>
+          <span class="skill-chip" data-en="Model Development & Deployment" data-ar="تطوير النماذج ونشرها">Model Development & Deployment</span>
+          <span class="skill-chip" data-en="REST APIs" data-ar="واجهات REST">REST APIs</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-title" data-en="Personal Strengths" data-ar="نقاط القوة الشخصية">Personal Strengths</h3>
+    <div class="chip-grid">
+      <span class="chip"><i class="fa-solid fa-users"></i> <span data-en="Team Player" data-ar="عمل جماعي">Team Player</span></span>
+      <span class="chip"><i class="fa-solid fa-clock"></i> <span data-en="Deadline Driven" data-ar="ملتزم بالمواعيد">Deadline Driven</span></span>
+      <span class="chip"><i class="fa-solid fa-rocket"></i> <span data-en="Self-Starter" data-ar="مبادر">Self-Starter</span></span>
+      <span class="chip"><i class="fa-solid fa-magnifying-glass"></i> <span data-en="Detail Oriented" data-ar="دقيق في التفاصيل">Detail Oriented</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section alt" id="projects">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-kicker" data-en="04 · Projects" data-ar="٠٤ · المشاريع">04 · Projects</span>
+      <h2 class="section-title" data-en="Selected Projects" data-ar="مشاريع مختارة">Selected Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-landmark"></i></div>
+        <h3 data-en="GBD Enterprise Systems" data-ar="أنظمة دائرة الموازنة العامة">GBD Enterprise Systems</h3>
+        <p data-en="Developed and maintained critical government systems including HR, Budget, Manpower, and IT Supplies systems using Oracle Forms and Reports for the General Budget Department." data-ar="طوّرت وصنت أنظمة حكومية حرجة تشمل الموارد البشرية والموازنة والقوى العاملة واللوازم باستخدام Oracle Forms وReports لدائرة الموازنة العامة.">Developed and maintained critical government systems including HR, Budget, Manpower, and IT Supplies systems using Oracle Forms and Reports for the General Budget Department.</p>
+        <div class="project-tags">
+          <span>Oracle</span><span>PL/SQL</span><span>Forms</span><span>Reports</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+        <h3 data-en="University of Petra Payroll" data-ar="نظام رواتب جامعة البترا">University of Petra Payroll</h3>
+        <p data-en="Full payroll web application built with Django and REST APIs, featuring automated salary calculations, reporting dashboards, and responsive web design." data-ar="تطبيق ويب متكامل لنظام الرواتب مبني بـ Django مع REST APIs، يتضمن حسابات رواتب آلية ولوحات تقارير وتصميم ويب متجاوب.">Full payroll web application built with Django and REST APIs, featuring automated salary calculations, reporting dashboards, and responsive web design.</p>
+        <div class="project-tags">
+          <span>Django</span><span>REST API</span><span>Bootstrap</span><span>jQuery</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-temperature-half"></i></div>
+        <h3>Sense Anywhere</h3>
+        <p data-en="Web application for managing and controlling IoT sensors using Django with API integration. Features real-time monitoring, chart-based reports, and responsive dashboard." data-ar="تطبيق ويب لإدارة ومراقبة حسّاسات إنترنت الأشياء باستخدام Django مع تكامل API. يتضمن مراقبة فورية وتقارير بيانية ولوحة تحكم متجاوبة.">Web application for managing and controlling IoT sensors using Django with API integration. Features real-time monitoring, chart-based reports, and responsive dashboard.</p>
+        <div class="project-tags">
+          <span>Django</span><span>API</span><span>IoT</span><span>Charts</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-lightbulb"></i></div>
+        <h3>JLIF Platform</h3>
+        <p data-en="Jordan Leaders in Innovation Fellowships web application. A platform connecting innovators and research leaders, built using Django with modern web technologies." data-ar="تطبيق ويب لبرنامج زمالات قادة الابتكار الأردنيين. منصة تربط المبتكرين وقادة البحث، مبنية باستخدام Django وتقنيات ويب حديثة.">Jordan Leaders in Innovation Fellowships web application. A platform connecting innovators and research leaders, built using Django with modern web technologies.</p>
+        <div class="project-tags">
+          <span>Django</span><span>Bootstrap</span><span>jQuery</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <h3 data-en="Stem Cell System" data-ar="نظام الخلايا الجذعية">Stem Cell System</h3>
+        <p data-en="Multi-platform healthcare application combining Windows desktop, PHP web, and Node.js backend with JSON APIs. Includes comprehensive reporting and data management." data-ar="تطبيق رعاية صحية متعدد المنصات يجمع بين سطح المكتب Windows وويب PHP وNode.js مع واجهات JSON. يشمل تقارير شاملة وإدارة بيانات.">Multi-platform healthcare application combining Windows desktop, PHP web, and Node.js backend with JSON APIs. Includes comprehensive reporting and data management.</p>
+        <div class="project-tags">
+          <span>PHP</span><span>Node.js</span><span>Windows App</span><span>JSON</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-book"></i></div>
+        <h3 data-en="Financial Dictionary App" data-ar="تطبيق قاموس المصطلحات المالية">Financial Dictionary App</h3>
+        <p data-en="Mobile application for Dictionary of Financial and Economic Terms, developed natively for Android using Kotlin. Provides offline access to comprehensive financial terminology." data-ar="تطبيق جوال لقاموس المصطلحات المالية والاقتصادية، مطوّر لنظام Android باستخدام Kotlin. يوفر وصولاً بدون إنترنت لمصطلحات مالية شاملة.">Mobile application for Dictionary of Financial and Economic Terms, developed natively for Android using Kotlin. Provides offline access to comprehensive financial terminology.</p>
+        <div class="project-tags">
+          <span>Kotlin</span><span>Android</span><span>Mobile</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-utensils"></i></div>
+        <h3>Foodjay</h3>
+        <p data-en="Food-related website built with Django featuring responsive design with Bootstrap, HTML5, CSS3 and jQuery for an engaging user experience." data-ar="موقع ويب متعلق بالطعام مبني بـ Django مع تصميم متجاوب باستخدام Bootstrap وHTML5 وCSS3 وjQuery لتجربة مستخدم جذابة.">Food-related website built with Django featuring responsive design with Bootstrap, HTML5, CSS3 and jQuery for an engaging user experience.</p>
+        <div class="project-tags">
+          <span>Django</span><span>Bootstrap</span><span>HTML5</span><span>CSS3</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-microscope"></i></div>
+        <h3 data-en="UOP Research Platform" data-ar="منصة البحث العلمي - جامعة البترا">UOP Research Platform</h3>
+        <p data-en="Computerized scientific research request submission system for University of Petra with workflow automation using Django, featuring reporting and DataTables integration." data-ar="نظام تقديم طلبات البحث العلمي المحوسب لجامعة البترا مع أتمتة سير العمل باستخدام Django، مع تقارير وتكامل DataTables.">Computerized scientific research request submission system for University of Petra with workflow automation using Django, featuring reporting and DataTables integration.</p>
+        <div class="project-tags">
+          <span>Django</span><span>Workflow</span><span>DataTables</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-car"></i></div>
+        <h3>Autopia</h3>
+        <p data-en="Automotive website developed and supported using ASP.NET, providing a platform for automotive services and information." data-ar="موقع ويب للسيارات مطوّر ومدعوم باستخدام ASP.NET، يوفر منصة لخدمات ومعلومات السيارات.">Automotive website developed and supported using ASP.NET, providing a platform for automotive services and information.</p>
+        <div class="project-tags">
+          <span>ASP.NET</span><span>C#</span><span>Web</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CV -->
+<section class="section" id="cv">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-kicker" data-en="05 · Resume" data-ar="٠٥ · السيرة الذاتية">05 · Resume</span>
+      <h2 class="section-title" data-en="Curriculum Vitae" data-ar="السيرة الذاتية">Curriculum Vitae</h2>
+      <p class="section-sub" data-en="Download a copy of my full CV." data-ar="حمّل نسخة من سيرتي الذاتية الكاملة.">Download a copy of my full CV.</p>
+    </div>
+
+    <div class="cv-actions">
+      <a href="Mohammad_Habahbeh_CV.docx" download class="btn btn-primary">
+        <i class="fa-solid fa-file-arrow-down"></i>
+        <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section alt" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-kicker" data-en="06 · Contact" data-ar="٠٦ · التواصل">06 · Contact</span>
+      <h2 class="section-title" data-en="Let's work together" data-ar="فلنعمل معًا">Let's work together</h2>
+      <p class="section-sub" data-en="Open to freelance projects, collaborations, and full-time opportunities in web development, mobile apps, and AI solutions." data-ar="مرحّب بالمشاريع المستقلة والتعاون وفرص العمل في تطوير الويب وتطبيقات الجوال وحلول الذكاء الاصطناعي.">Open to freelance projects, collaborations, and full-time opportunities in web development, mobile apps, and AI solutions.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a href="mailto:habahbeh1000@gmail.com" class="contact-card">
+        <i class="fa-solid fa-envelope"></i>
+        <div><h4 data-en="Email" data-ar="البريد الإلكتروني">Email</h4><span>habahbeh1000@gmail.com</span></div>
+      </a>
+      <a href="tel:+962776900900" class="contact-card">
+        <i class="fa-solid fa-phone"></i>
+        <div><h4 data-en="Phone" data-ar="الهاتف">Phone</h4><span dir="ltr">+962 776 900 900</span></div>
+      </a>
+      <a href="https://github.com/habahbeh" target="_blank" rel="noopener" class="contact-card">
+        <i class="fa-brands fa-github"></i>
+        <div><h4>GitHub</h4><span>/habahbeh</span></div>
+      </a>
+      <a href="https://www.linkedin.com/in/mohammad-habahbeh/" target="_blank" rel="noopener" class="contact-card">
+        <i class="fa-brands fa-linkedin"></i>
+        <div><h4>LinkedIn</h4><span>/in/mohammad-habahbeh</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Mohammad Habahbeh</strong>
+      <p data-en="Full-Stack Developer · Oracle Programmer" data-ar="مطوّر فل ستاك · مبرمج أوراكل">Full-Stack Developer · Oracle Programmer</p>
+    </div>
+    <div class="footer-socials">
+      <a href="https://github.com/habahbeh" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/mohammad-habahbeh/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:habahbeh1000@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p class="copyright">&copy; <span id="year"></span> Mohammad Habahbeh - <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>
