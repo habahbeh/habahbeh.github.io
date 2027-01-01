@@ -28,18 +28,18 @@
 
   const typePhrases = {
     en: [
-      'Full-Stack Developer & Oracle Programmer',
-      'M.Sc. Computer Science · Zarqa University',
-      'Python · Django · React Native · Node.js',
-      '16+ Years at General Budget Department',
-      'Web · Mobile · AI Solutions'
+      'AI Engineer · RAG · LLMs · Voice AI',
+      'Digital Transformation Manager @ GBD',
+      'Building AI that understands Arabic',
+      'AI Agents · LangChain · Whisper',
+      'Founder of Sygma · M.Sc. CS (AI/ML)'
     ],
     ar: [
-      'مطوّر فل ستاك ومبرمج أوراكل',
-      'ماجستير علوم حاسوب · جامعة الزرقاء',
-      'Python · Django · React Native · Node.js',
-      'أكثر من ١٦ عامًا في دائرة الموازنة العامة',
-      'ويب · موبايل · حلول ذكاء اصطناعي'
+      'مهندس ذكاء اصطناعي · RAG · LLMs · صوت',
+      'مدير التحول الرقمي · دائرة الموازنة العامة',
+      'أبني ذكاءً اصطناعيًا يفهم العربية',
+      'وكلاء ذكيون · LangChain · Whisper',
+      'مؤسس Sygma · ماجستير علوم حاسوب'
     ]
   };
 
